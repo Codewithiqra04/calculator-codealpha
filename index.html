@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CodeAlpha — Calculator | Iqra</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="page-head">
+    <h1 class="main-heading">CodeAlpha Calculator</h1>
+    <p class="intro">Calculator project developed as part of my CodeAlpha internship tasks.</p>
+    <button id="themeToggle" aria-label="Toggle theme">Dark Mode</button>
+  </header>
+
+  <main class="wrap" role="application" aria-label="Calculator">
+    <div class="title">
+      <div class="brand">CodeAlpha • Calculator</div>
+      <div class="kbd-hint">Keyboard: 0–9, + − × ÷, Enter, Backspace, Esc</div>
+    </div>
+
+    <section class="screen" aria-live="polite" aria-atomic="true">
+      <div id="history" class="history"></div>
+      <div id="result" class="result">0</div>
+    </section>
+
+    <section class="keys" aria-label="Calculator Keys">
+      <button class="danger" data-action="clear" aria-label="All Clear (Esc)">AC</button>
+      <button data-action="invert" aria-label="Toggle Sign">±</button>
+      <button data-action="percent" aria-label="Percent">%</button>
+      <button class="op" data-op="/" aria-label="Divide (/))">÷</button>
+
+      <button data-num>7</button>
+      <button data-num>8</button>
+      <button data-num>9</button>
+      <button class="op" data-op="*" aria-label="Multiply (*)">×</button>
+
+      <button data-num>4</button>
+      <button data-num>5</button>
+      <button data-num>6</button>
+      <button class="op" data-op="-" aria-label="Subtract (-)">−</button>
+
+      <button data-num>1</button>
+      <button data-num>2</button>
+      <button data-num>3</button>
+      <button class="op" data-op="+" aria-label="Add (+)">+</button>
+
+      <button data-num class="span-2">0</button>
+      <button data-dot aria-label="Decimal">.</button>
+      <button class="eq" data-action="equals" aria-label="Equals (Enter)">=</button>
+
+      <button class="danger span-2" data-action="del" aria-label="Delete (Backspace)">DEL</button>
+      <button class="span-2" data-action="copy" aria-label="Copy result to clipboard">COPY</button>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Built by Iqra as part of the CodeAlpha Internship — 2025
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
